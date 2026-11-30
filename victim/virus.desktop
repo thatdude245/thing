@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=virus
+Comment=Run this to launch the virus
+Icon=dialog-error
+Exec=/bin/bash -c 'cd "$(dirname "$(readlink -f "$0")")" && ./run_virus.sh'
+Path=/home
+Terminal=false
+Categories=Utility;
